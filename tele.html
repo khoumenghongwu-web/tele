@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telegram QR Login</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.box {
+    text-align: center;
+    max-width: 400px;
+    padding: 20px;
+}
+
+/* QR image */
+.qr {
+    width: 220px;
+    height: 220px;
+    margin: 0 auto 20px;
+}
+
+/* Title */
+h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* Steps text */
+.steps {
+    text-align: left;
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.steps span {
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Link */
+a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #2aabee;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <!-- QR Code -->
+    <img src="../2.png" alt="QR Code" class="qr">
+
+    <!-- Title -->
+    <h2>Scan From Mobile Telegram</h2>
+
+    <!-- Steps -->
+    <div class="steps">
+        <span>1. Open Telegram on your phone</span>
+        <span>2. Go to Settings > Devices > Link Desktop Device</span>
+        <span>3. Scan this image to Log In</span>
+    </div>
+
+    <!-- Link -->
+    <a href="#">Log in using phone number</a>
+
+</div>
+
+</body>
+</html>
